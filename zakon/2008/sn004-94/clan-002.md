@@ -1,0 +1,3 @@
+Član 2.
+U članu 15. stav 2. mijenja se i glasi:
+„U postupku ostvarivanja prava iz člana 14. tačka 6. i 8. ovog zakona, branioci i članovi njihovih porodica svoj status dokazuju rješenjem nadležne općinske službe o priznavanju statusa dobitnika ratnog priznanja, ratnog vojnog invalida, člana porodice šehida, poginulog, umrlog, nestalog bran-ioca i člana uže porodice poginulog, umrlog ili nestalog dobitnika ratnog priznanja ili odlikovanja i nezaposlenog demobiliziranog branioca, odnosno uvjerenjem nadležnog organa, izdatog u skladu sa Zakonom o upravnom postupku („Službene novine Federacije Bosne i Hercegovine“, broj: 2/98 i 48/99)“.
