@@ -1,0 +1,1 @@
+Na osnovu člana 37. stav 1. tačka f) Ustava Zeničko-dobojskog kantona i člana 20. Zakona o Agenciji za privatizaciju („Službene novine Federacije Bosne i Hercegovine“, broj: 18/96 i 2/02), Skupština Zeničko-dobojskog kantona, na 44. sjednici, održanoj dana 05.08.2010. godine, donosi
