@@ -1,0 +1,14 @@
+Član 33.
+(Ministarstvo zdravstva – tekući i kapitalni tansferi)
+(1) Sredstva utvrđena u razdjelu 21, budžetska organizacija
+01, potrošačka jedinica 0001 Budžeta – Ministarstvo
+zdravstva – Pozicije: “Tekući transferi neprofitnim
+organizacijama” i “Transfer drugim nivoima vlasti”,
+koristit će se prema programima utroška koje donosi
+Vlada Kantona.
+(2) Sredstva utvrđena u razdjelu 21, budžetska organizacija
+01, potrošačka jedinica 0001 Budžeta – Ministarstvo
+zdravstva - Pozicija “Kapitalni transferi drugim
+nivoima vlasti – za zdravstvo”, koristit će se prema
+programu utroška, odnosno prema aktima koje donosi
+Vlada Kantona.

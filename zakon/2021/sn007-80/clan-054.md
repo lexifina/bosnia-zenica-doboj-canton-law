@@ -1,0 +1,12 @@
+Član 54.
+(Dostavljanje izvještaja o namjenskoj upotrebi budžetskih sredstava)
+(1) Budžetski korisnici su dužni najmanje jednom
+polugodišnje dostaviti izvještaj o namjenskoj upotrebi
+budžetskih sredstava nadležnom ministarstvu.
+(2) Korisnici doznačenih transfera ili zajmova dužni su
+dostaviti budžetskom korisniku izvještaj o namjenskom
+utrošku sredstava.
+(3) U slučaju da korisnici iz stava (2) ovog člana ne dostave
+izvještaj o namjenskom utrošku sredstava neće imati
+pravo aplicirati za dodjelu sredstava u narednoj
+fiskalnoj godini.
