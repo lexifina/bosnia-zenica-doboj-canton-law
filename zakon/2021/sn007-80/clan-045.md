@@ -1,0 +1,3 @@
+Član 45.
+(Korištenje namjenskih sredstva ostvarenih po osnovu posebne naknade za zaštitu od prirodnih i drugih nesreća)
+Namjenska sredstva ostvarena po osnovu posebne naknade za zaštitu od prirodnih i drugih nesreća, koristit će se u skladu sa Zakonom o spašavanju ljudi i materijalnih dobara od prirodnih i drugih nesreća (“Službene novine Federacije Bosne i Hercegovine”, broj: 39/03, 22/06 i 43/10) i Odlukom o uslovima i načinu korištenja sredstava ostvarenih po osnovu posebne naknade za zaštitu od prirodnih i drugih nesreća (“Službene novine Federacije Bosne i Hercegovine”, broj 4/12), a prema programu utroška koji donosi Vlada Kantona.
