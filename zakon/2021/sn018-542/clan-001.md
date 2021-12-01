@@ -1,0 +1,3 @@
+Član 1.
+(Izmjena člana 29. Zakona)
+U Zakonu o izvršavanju Budžeta Zeničko-dobojskog kantona za 2021. godinu (“Službene novine Zeničko-dobojskog kantona”, broj: 7/21), u članu 29. u stavu (2), riječi “Pozicija “Kapitalni transferi u inostranstvu”, koristit će prema programu utroška koji donosi Vlada Kantona”, zamjenjuju se riječima “Pozicije: “Kapitalni transferi drugim nivoima vlasti”, “Kapitalni transferi drugim nivoima vlasti – subvencije općinama za poslovne zone i druge projekte” i “Kapitalni transferi u inostranstvu”, koristit će se prema programima utroška, odnosno aktima koje donosi Vlada Kantona”.

@@ -1,0 +1,4 @@
+MINISTARSTVO ZA PRIVREDU
+Broj: 01-02-15873/21 PREDSJEDAVAJUĆI
+Datum; 29.11.2021. godine
+Zenica Ćazim Huskić, s.r.
