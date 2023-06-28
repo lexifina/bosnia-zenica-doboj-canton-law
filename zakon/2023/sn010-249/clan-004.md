@@ -1,0 +1,3 @@
+Član 4.
+(Izmjena člana 18. stav (3) Zakona)
+U članu 18. stav (3), mijenja se i glasi: „(3) Visina osnovice za obračun plaće za zaposlene u kantonalnim organima državne službe i drugim budžetskim korisnicima Zeničko-dobojskog kantona, na koje se primjenjuje Zakon o plaćama i naknadama u organima vlasti Zeničko-dobojskog kantona („Službene novine Zeničko-dobojskog kantona“, broj: 1/18, 10/19, 11/19 - isp. i 8/22), za budžetsku 2023. godinu, za period od 01.01.2023. do 31.05.2023. godine, utvrđuje se u iznosu od 330,00 KM, te se utvrđuje bod 1,0 za obračun plaće, a za period od 01.06.2023. do 31.12.2023. godine visina osnovice za obračun plaće utvrđuje se u iznosu od 330,00 KM, te se utvrđuje bod 1,15 za obračun plaće.”
