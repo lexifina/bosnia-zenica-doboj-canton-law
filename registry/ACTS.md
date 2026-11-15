@@ -1,44 +1,8 @@
 # Every act in this repository
 
-61 acts, 61 versions. Each act lives in a folder named by its kind, year and identifier, `<kind>/<year>/<identifier>/` (acts published before that layout keep their own folder, listed in data/paths.json); its README.md lists its articles and the decisions made by hand. Dates are in-force days. Generated on every publish; the same list is in [data/acts.json](data/acts.json).
+61 acts, 61 versions. Each act lives in a folder named by its kind, year and identifier, `<kind>/<year>/<identifier>/` (since 2026-11-15 every act, including the first build's, which until then had folders at the top named by their id; data/paths.json maps every id to its folder); its README.md lists its articles and the decisions made by hand. Dates are in-force days. Generated on every publish; the same list is in [data/acts.json](data/acts.json).
 
-## o-mirnom-okupljanju (1)
-
-| Act | Folder | Status | Versions | From | Latest |
-| --- | --- | --- | ---: | --- | --- |
-| Zakon o mirnom okupljanju | [`o-mirnom-okupljanju/`](o-mirnom-okupljanju/) | in force | 1 | 2023-12-20 | 2023-12-20 |
-
-## o-mirovnom-i-arbitraznom-vijecu (1)
-
-| Act | Folder | Status | Versions | From | Latest |
-| --- | --- | --- | ---: | --- | --- |
-| Zakon o mirovnom i arbitražnom vijeću | [`o-mirovnom-i-arbitraznom-vijecu/`](o-mirovnom-i-arbitraznom-vijecu/) | in force | 1 | 2024-04-19 | 2024-04-19 |
-
-## o-obiljezavanju-znacajnih-datuma (1)
-
-| Act | Folder | Status | Versions | From | Latest |
-| --- | --- | --- | ---: | --- | --- |
-| Zakon o obilježavanju značajnih datuma | [`o-obiljezavanju-znacajnih-datuma/`](o-obiljezavanju-znacajnih-datuma/) | in force | 1 | 2025-10-21 | 2025-10-21 |
-
-## o-porezu-na-promet-nekretnina (1)
-
-| Act | Folder | Status | Versions | From | Latest |
-| --- | --- | --- | ---: | --- | --- |
-| Zakon o porezu na promet nekretnina | [`o-porezu-na-promet-nekretnina/`](o-porezu-na-promet-nekretnina/) | in force | 1 | 2026-01-08 | 2026-01-08 |
-
-## o-prijavljivanju-i-postupku-provjere-podataka-o-imovini-nosi (1)
-
-| Act | Folder | Status | Versions | From | Latest |
-| --- | --- | --- | ---: | --- | --- |
-| Zakon o prijavljivanju i postupku provjere podataka o imovini nosilaca javnih funkcija | [`o-prijavljivanju-i-postupku-provjere-podataka-o-imovini-nosi/`](o-prijavljivanju-i-postupku-provjere-podataka-o-imovini-nosi/) | in force | 1 | 2026-06-06 | 2026-06-06 |
-
-## o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti (1)
-
-| Act | Folder | Status | Versions | From | Latest |
-| --- | --- | --- | ---: | --- | --- |
-| Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom -prečišćeni tekst- | [`o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti/`](o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti/) | in force | 1 | 2025-03-24 | 2025-03-24 |
-
-## zakon (55, of which 30 amending acts)
+## zakon (61, of which 30 amending acts)
 
 | Act | Folder | Status | Versions | From | Latest |
 | --- | --- | --- | ---: | --- | --- |
@@ -85,15 +49,21 @@
 | Zakon o izmjenama zakona o plaćama i naknadama policijskih službenika Zeničko-dobojskog kantona | [`zakon/2022/sn004-90/`](zakon/2022/sn004-90/) | in force | 1 | 2022-02-05 | 2022-02-05 |
 | Zakon o dopuni zakona o kantonalnim ministarstvima i drugim tijelima kantonalne uprave | [`zakon/2022/sn008-156/`](zakon/2022/sn008-156/) | amending act | 1 | 2022-04-07 | 2022-04-07 |
 | Zakon o izmjenama zakona o naučnoistraživačkoj djelatnosti | [`zakon/2022/sn016-458/`](zakon/2022/sn016-458/) | in force | 1 | 2022-09-03 | 2022-09-03 |
+| Zakon o mirnom okupljanju | [`zakon/2023/sn018-628/`](zakon/2023/sn018-628/) | in force | 1 | 2023-12-20 | 2023-12-20 |
 | Zakon o izmjeni zakona o vladi Zeničko-dobojskog kantona | [`zakon/2023/sn003-56/`](zakon/2023/sn003-56/) | in force | 1 | 2023-03-13 | 2023-03-13 |
 | Zakon o izmjenama i dopuni zakona o unutrašnjim poslovima Zeničko-dobojskog kantona | [`zakon/2023/sn008-174/`](zakon/2023/sn008-174/) | amending act | 1 | 2023-05-31 | 2023-05-31 |
+| Zakon o mirovnom i arbitražnom vijeću | [`zakon/2024/sn007-267/`](zakon/2024/sn007-267/) | in force | 1 | 2024-04-19 | 2024-04-19 |
 | Zakon o izmjeni zakona o plaćama i naknadama u organima vlasti Zeničko-dobojskog kantona | [`zakon/2024/sn004-162/`](zakon/2024/sn004-162/) | in force | 1 | 2024-02-24 | 2024-02-24 |
 | Zakon o izmjeni zakona o plaćama i naknadama policijskih službenika Zeničko-dobojskog kantona | [`zakon/2024/sn004-163/`](zakon/2024/sn004-163/) | in force | 1 | 2024-02-24 | 2024-02-24 |
 | Zakon o izmjenama i dopuni zakona o plaćama | [`zakon/2024/sn010-440/`](zakon/2024/sn010-440/) | amending act | 1 | 2024-05-29 | 2024-05-29 |
 | Zakon o dopunskim pravima branilaca i članova njihovih porodica | [`zakon/2024/sn015-655/`](zakon/2024/sn015-655/) | amending act | 1 | 2024-08-16 | 2024-08-16 |
+| Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom -prečišćeni tekst- | [`zakon/2025/sn004-166/`](zakon/2025/sn004-166/) | in force | 1 | 2025-03-24 | 2025-03-24 |
+| Zakon o obilježavanju značajnih datuma | [`zakon/2025/sn016-882/`](zakon/2025/sn016-882/) | in force | 1 | 2025-10-21 | 2025-10-21 |
+| Zakon o porezu na promet nekretnina | [`zakon/2025/sn024-1239/`](zakon/2025/sn024-1239/) | in force | 1 | 2026-01-08 | 2026-01-08 |
 | Zakon o izmjenama i dopunama zakona o policijskim službenicima Zeničko-dobojskog kantona | [`zakon/2025/sn001-1/`](zakon/2025/sn001-1/) | amending act | 1 | 2025-01-28 | 2025-01-28 |
 | Zakon o izmjenama i dopunama zakona o inspekcijama Zeničko-dobojskog kantona | [`zakon/2025/sn010-665/`](zakon/2025/sn010-665/) | amending act | 1 | 2025-07-17 | 2025-07-17 |
 | Zakon o izmjeni zakona o proglašenju spomenika prirode “tajan” | [`zakon/2025/sn012-709/`](zakon/2025/sn012-709/) | in force | 1 | 2025-07-25 | 2025-07-25 |
 | Zakon o izmjenama zakona o policijskim službenicima Zeničko-dobojskog kantona | [`zakon/2025/sn016-880/`](zakon/2025/sn016-880/) | in force | 1 | 2025-10-21 | 2025-10-21 |
 | Zakon o izmjeni zakona o plaćama i naknadama policijskih službenika Zeničko-dobojskog kantona | [`zakon/2025/sn016-881/`](zakon/2025/sn016-881/) | in force | 1 | 2025-10-21 | 2025-10-21 |
 | Zakon o izmjeni i dopunama zakona o šumama | [`zakon/2025/sn024-1241/`](zakon/2025/sn024-1241/) | amending act | 1 | 2026-01-08 | 2026-01-08 |
+| Zakon o prijavljivanju i postupku provjere podataka o imovini nosilaca javnih funkcija | [`zakon/2026/sn012-470/`](zakon/2026/sn012-470/) | in force | 1 | 2026-06-06 | 2026-06-06 |
