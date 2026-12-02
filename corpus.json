@@ -1,0 +1,17 @@
+{
+ "corpus": "ba/federation/zenica-doboj-canton/acts",
+ "path": "bosnia-and-herzegovina/federation/zenica-doboj-canton/acts",
+ "acts": 61,
+ "future_branch": "buducnost",
+ "publisher": "Zeničko-dobojski kanton (zdk.ba)",
+ "name": "Zenica-Doboj Canton",
+ "code": "BA-04",
+ "language": "bs",
+ "coverage": "61 acts, 61 dated versions from 2009-05-30 to 2026-06-06; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2009-05-30",
+ "record_to": "2026-11-10",
+ "checked_on": "2026-11-10",
+ "record_note": "Publisher: Zeničko-dobojski kanton (zdk.ba).",
+ "in_force_trailer": "In-force"
+}
